@@ -1,4 +1,4 @@
-# Antigravity Expense Tracker
+# Saru's Expense Tracker
 
 A responsive, full-stack personal finance application designed to track daily transactions and visualize spending habits. Built with a modern JavaScript architecture, this tool features secure session management, real-time data visualization, and persistent cloud storage.
 
