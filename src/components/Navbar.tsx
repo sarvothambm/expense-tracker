@@ -16,7 +16,7 @@ export default function Navbar() {
               <Wallet className="h-5 w-5 sm:h-6 sm:w-6 text-white" />
             </div>
             <span className="font-bold text-base sm:text-xl bg-clip-text text-transparent bg-gradient-to-r from-indigo-400 to-violet-400 truncate">
-              Antigravity Pay
+              Saruu Pay
             </span>
           </div>
 
